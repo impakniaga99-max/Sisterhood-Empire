@@ -1,0 +1,6 @@
+{
+  "name": "Sisterhood Empire Collection — Profil Syarikat",
+  "description": "Profil Syarikat Rasmi Sisterhood Empire Collection (Sisterhood Collection / Aien Zainol), perniagaan fesyen wanita dan pakaian bersaiz besar (plus size) di Bertam, Pulau Pinang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
